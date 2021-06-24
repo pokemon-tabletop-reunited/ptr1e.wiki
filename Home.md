@@ -1,5 +1,3 @@
-Welcome to the Foundry Pokemon Tabletop United System wiki!
+The wiki has moved!
 
-The Wiki is still currently a WIP. If you'd like to contribute feel free to reach out to us over on Discord or through Github!
-
-
+We now have our own wiki, please check it out! https://ptufvtt.com/en/home
